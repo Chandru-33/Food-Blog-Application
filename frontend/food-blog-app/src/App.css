@@ -1,0 +1,292 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+:root {
+  --primary: #213547;
+  --secondary: #d4f6e8;
+  --accent: #2c4860;
+  --danger: #ef3535;
+  --text-dark: #1a1a1a;
+  --text-light: #6c757d;
+  --bg-light: #f9f9f9;
+}
+
+/* ---------- Header ---------- */
+header {
+  width: 100%;
+  height: 65px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 2rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  position: fixed;
+  top: 0;
+  z-index: 100;
+  background-color: #fff;
+}
+
+header h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+header ul {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+header ul li {
+  list-style: none;
+}
+
+li a {
+  text-decoration: none;
+  color: var(--text-dark);
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+li a:hover,
+li a.active {
+  background-color: var(--secondary);
+  color: var(--primary);
+}
+
+/* ---------- Section ---------- */
+section {
+  width: 90%;
+  margin: 0 auto;
+  padding-top: 7rem;
+}
+
+.home {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4rem;
+  min-height: 85vh;
+}
+
+.home .left h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--primary);
+}
+
+.home .left h5 {
+  margin: 1.5rem 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text-light);
+}
+
+.home button {
+  background-color: var(--primary);
+  color: #fff;
+  padding: 0.7rem 1.8rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s;
+}
+
+.home button:hover {
+  background-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+/* ---------- Card ---------- */
+.card-container {
+  width: 85%;
+  margin: 3rem auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+.card {
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card-body {
+  background-color: var(--secondary);
+  padding: 1rem;
+  text-align: center;
+}
+
+.card-body .title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--text-dark);
+}
+
+.card-body .icons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.8rem;
+}
+
+.card-body .timer {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--primary);
+}
+
+/* ---------- Action Buttons ---------- */
+.action {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.editIcon {
+  color: var(--primary);
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.deleteIcon {
+  color: var(--danger);
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.deleteIcon:hover {
+  color: #c22;
+}
+
+/* ---------- Modal ---------- */
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 40%;
+  padding: 2rem;
+  border-radius: 10px;
+  background: #fff;
+  z-index: 200;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+.backdrop {
+  position: fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background-color: rgba(0,0,0,0.6);
+  z-index: 150;
+}
+
+/* ---------- Forms ---------- */
+.form {
+  width: 100%;
+  text-align: center;
+}
+
+.form-control {
+  display: flex;
+  justify-content: space-between;
+  margin: 1rem 0;
+  gap: 1rem;
+}
+
+.form-control .input,
+.form-control .input-textarea {
+  flex: 1;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.form-control .input:focus,
+.form-control .input-textarea:focus {
+  border-color: var(--primary);
+}
+
+.form button {
+  margin-top: 1.5rem;
+  padding: 0.6rem 1.5rem;
+  background-color: var(--secondary);
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form button:hover {
+  background-color: var(--accent);
+  color: #fff;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  width: 100%;
+  height: 40px;
+  background-color: var(--primary);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  bottom: 0;
+  font-size: 14px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 992px) {
+  .home {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+  }
+  
+  .modal {
+    width: 80%;
+  }
+}
+
+@media (max-width: 576px) {
+  header ul {
+    gap: 1rem;
+  }
+
+  .home .left h1 {
+    font-size: 2rem;
+  }
+
+  .card-container {
+    grid-template-columns: 1fr;
+  }
+}
